@@ -2,11 +2,11 @@
 [![Followers](https://img.shields.io/github/followers/eshadesigns?label=Followers&style=flat-square)](https://github.com/eshadesigns)
 
 ## About
-👋 Heyo, I'm **Esha Gokulram**. I'm a student at the **University of Florida** focused on building projects in Python, JavaScript, and data visualization with a focus on creative coding, algorithm visualization, and interactive web applications.
+👋 Hii, I'm **Esha Gokulram**. I'm a student at the **University of Florida** focused on building projects in Python, JavaScript, and C++ with a focus on creative coding, algorithm visualization, and interactive web applications.
 
 - 📍 Location: Florida
 - 🎓 Education: University of Florida
-- 📅 Hacking Since: 2020
+- 📅 Coding Since: 2020
 
 ## Featured Projects
 - 🌳 [FractalTrees](https://github.com/eshadesigns/FractalTrees) — Sketches fractal tree using Python Turtle (Python)
